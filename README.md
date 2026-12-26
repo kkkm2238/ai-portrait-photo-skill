@@ -1,7 +1,5 @@
 # AI写真 Skill — 60套写真提示词 + 锁脸方法
 
-生了4000多张AI写真后打包开源。同一个人、60套穿搭和光感，每套一条现成提示词，姿势逐张锁定。
-
 | 白高领挂脖棚拍 | 蓝宝石黑礼服 | 黑羽毛珍珠特写 | 清晨窗光 |
 |---|---|---|---|
 | ![白挂脖](examples/white-halter.jpg) | ![蓝宝石](examples/sapphire.jpg) | ![黑羽毛](examples/black-feather.jpg) | ![清晨窗光](examples/morning-window.jpg) |
