@@ -1,8 +1,8 @@
 # AI写真 Skill
 
-| 白高领挂脖 | 蓝宝石 | 黑羽毛珍珠 | 清晨窗光 | 烛光暗调 |
-|---|---|---|---|---|
-| ![白挂脖](examples/white-halter.jpg) | ![蓝宝石](examples/sapphire.jpg) | ![黑羽毛](examples/black-feather.jpg) | ![清晨窗光](examples/morning-window.jpg) | ![烛光](examples/candlelight.jpg) |
+| 白高领挂脖 | 蓝宝石 | 黑羽毛珍珠 | 清晨窗光 | 烛光暗调 | 冬日胶片 |
+|---|---|---|---|---|---|
+| ![白挂脖](examples/white-halter.jpg) | ![蓝宝石](examples/sapphire.jpg) | ![黑羽毛](examples/black-feather.jpg) | ![清晨窗光](examples/morning-window.jpg) | ![烛光](examples/candlelight.jpg) | ![冬日胶片](examples/winter-film.jpg) |
 
 ## 写真是什么
 一个人、一套光、一个机位，拍出一组照片。穿搭和场景不重要，重要的是怎么拍、光怎么打、皮肤和头发什么质感。
@@ -14,7 +14,7 @@
 
 ## 写真套装
 ### 棚拍特写
-黑羽毛珍珠极近特写 / 红摇粒绒杂志棚拍 / 蓝宝石棚拍 / 白高领挂脖珍珠 / 灰毛强闪光 / 异域编发 / 棕色近景特写 / 烛光暗调电影写真
+黑羽毛珍珠极近特写 / 红摇粒绒杂志棚拍 / 蓝宝石棚拍 / 白高领挂脖珍珠 / 灰毛强闪光 / 异域编发 / 棕色近景特写 / 烛光暗调电影写真 / 冬日胶片围巾特写
 ### 日光写真
 清晨窗光 / 青发箍橘子梦核 / 海边白衬衫胶片 / 柏油路面正午光 / seojimin日光 / 蓝天 / 海边日落
 
@@ -32,4 +32,4 @@
 3. **动作骨架**：拆到手放哪、头往哪偏，不写形容词
 4. **放大检查**：手、耳环、发型、镜子倒影，缩略图不算数
 
-完整规矩见 `SKILL.md`，15套提示词在 `prompts/`。
+完整规矩见 `SKILL.md`，16套提示词在 `prompts/`。
