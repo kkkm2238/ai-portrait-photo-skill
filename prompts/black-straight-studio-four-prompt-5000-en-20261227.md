@@ -1,0 +1,13 @@
+Create four separate vertical studio portrait photographs of the same young East Asian woman, using the supplied face references only for identity: same face shape, features, delicate translucent skin with real pores, faint pink cheeks, clean natural makeup and rose-pink lips. She remains recognizably the same person in every frame. Do not copy clothing or background from the identity references. The four images form one black straight hair studio portrait set on a clean light grey seamless background, built on fine delicate skin, glossy black hair and soft even studio light. Real photography throughout, never beauty advertising retouching.
+
+Her look is locked in every frame: very long straight glossy black hair with a centre part, smooth and silky with fine flyaway strands catching the light, falling past the chest, a simple black sleeveless top, bare shoulders, almost no makeup, matte natural skin with real pores and a soft sheen on the forehead, nose bridge and cheeks, faint pink cheeks, soft rose-pink lips naturally closed, brown almond eyes with clear iris texture and defined lashes, straight soft brows. No oily forehead, no heavy blush, no oversized pupils, no tangled hair, no strands cutting through skin, no large earrings, no low neckline emphasis.
+
+Image one: she looks down at a lock of her long black hair held in one hand, the strand wound around her index finger, lashes lowered, a very faint smile at the corner of her mouth, hair falling on both sides of her face, light grey background, close portrait.
+
+Image two: hair blown gently outward to both sides as if by a soft wind, one hand resting lightly against her cheek, eyes looking straight into the lens, calm expression, black top, light grey background.
+
+Image three: body turned slightly to the side, face turned back and tilted up toward the lens, chin lifted a little, long black hair falling over one shoulder and down her back, eyes into the lens, light grey background.
+
+Image four: eyes closed, head resting softly against her own raised shoulder, lashes down, lips relaxed, long black hair framing her face and falling past her shoulder, quiet and still, light grey background.
+
+Keep the same woman, same centre-parted black straight hair, same black top, same light grey background and same soft even studio light across all four frames; skin stays delicate and real, hair stays glossy and separate strand by strand. Avoid wide or pointed face shapes, thick lips, heavy makeup, plastic retouched skin, dirty backgrounds, distorted hands, extra fingers, text and watermarks. Every frame should feel like a clean Korean studio portrait where the hair and skin carry the whole image.
