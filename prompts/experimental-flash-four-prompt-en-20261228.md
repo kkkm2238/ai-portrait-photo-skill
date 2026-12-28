@@ -1,0 +1,11 @@
+Create four separate vertical experimental fashion portraits of the same young East Asian woman, using the supplied face references only for identity: same face shape, features and proportions in every frame. Do not copy clothing, background or makeup from the identity references. Real film direct-flash photography, vertical 3:4. Extreme contrast: highlights blown to pure white with almost no skin detail, shadows sunk to dead black, very little mid-grey. One single hard light from close at the side, shadow edges cut like a knife. Coarse grain, slight defocus or hand-shake smear, sharpness is not the goal. Bold composition: the subject is cut off by the frame or occupies only one corner, the rest pure black or pure white. Messy black long hair, smeared black eye makeup, expression cold, fierce or vacant, never pleasing the camera.
+
+Image one, pure black and white: slow shutter plus flash, she whips her head hard, hair and face dragging into two layers of ghost afterimage, only one eye and her lips sharp, background all black, face in the lower left with large black negative space above.
+
+Image two, pure black and white: shot from above her head, she tilts her head back so her face is upside down in the frame, eyes looking into the lens, long hair spread across the lower half like black water, face blown white, smeared dark eye makeup.
+
+Image three, the only colour frame: deep blue-black background, wet hair stuck to her face, direct flash turning water droplets into bright white points, she looks down and up through her hair, wet skin and shoulder catching the flash, everything else near black.
+
+Image four, pure black and white: her side profile cuts in from the right edge of the frame, only forehead, nose tip, lips and chin visible, all blown white, hair flying left into thin lines across pure black negative space.
+
+Keep the same woman, same messy black hair and same smeared black eye makeup across all four frames. Avoid complete centred faces, soft light, sweet smiles, fine retouched skin, too much mid-grey, content in the background, sharp clean images, warm filters, misplaced features, extra fingers, an extra eye, text and watermarks. If it looks like a normal pretty portrait, the set has failed.
