@@ -1,11 +1,11 @@
 ---
 name: ai-portrait-photo
-description: 生成同一个人45套AI写真提示词，含锁脸方法、借维度规矩和翻车检查清单。用户要写真提示词、复刻写真光感、换姿势，或想让AI角色保持同一张脸时使用。
+description: 生成同一个人46套AI写真提示词，含锁脸方法、借维度规矩和翻车检查清单。用户要写真提示词、复刻写真光感、换姿势，或想让AI角色保持同一张脸时使用。
 ---
 
 # AI写真 Skill
 
-只要写真：一个人、一套光、一个机位拍一组。重要的是拍摄、光感、皮肤和头发质感。prompts/里45套，每套一条现成提示词，姿势逐张锁定，示例图在examples/。
+只要写真：一个人、一套光、一个机位拍一组。重要的是拍摄、光感、皮肤和头发质感。prompts/里46套，每套一条现成提示词，姿势逐张锁定，示例图在examples/。
 
 ## 用法
 
@@ -32,3 +32,5 @@ description: 生成同一个人45套AI写真提示词，含锁脸方法、借维
 - 过期胶片草原五图：`prompts/expired-film-grassland-five-prompt-en-20261230.md`，示例 `examples/expired-film-grassland.jpg`
 
 - 深青杂志四图：`prompts/deep-teal-magazine-four-prompt-en-20261230.md`，示例 `examples/deep-teal-magazine.jpg`
+
+- 藤叶影四图：`prompts/ivy-leaf-shadow-four-prompt-en-20261230.md`，示例 `examples/ivy-leaf-shadow.jpg`
