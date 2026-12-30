@@ -32,7 +32,7 @@
 3. **动作骨架**：拆到手放哪、头往哪偏，不写形容词
 4. **放大检查**：手、耳环、发型、镜子倒影，缩略图不算数
 
-完整规矩见 `SKILL.md`，47套提示词在 `prompts/`。
+完整规矩见 `SKILL.md`，48套提示词在 `prompts/`。
 
 - 90年代秀场反转片：`prompts/nineties-runway-three-prompt-en-20261228.md`，示例 `examples/nineties-runway.jpg`
 
@@ -53,3 +53,5 @@
 - 藤叶影四图：`prompts/ivy-leaf-shadow-four-prompt-en-20261230.md`，示例 `examples/ivy-leaf-shadow.jpg`
 
 - 雾感百合树林五图：`prompts/misty-lily-forest-five-prompt-en-20261230.md`，示例 `examples/misty-lily-forest.jpg`
+
+- 冬日楼梯间灰蓝围巾四图：`prompts/winter-stairwell-scarf-four-prompt-en-20261230.md`，示例 `examples/winter-stairwell-scarf.jpg`
