@@ -32,7 +32,7 @@
 3. **动作骨架**：拆到手放哪、头往哪偏，不写形容词
 4. **放大检查**：手、耳环、发型、镜子倒影，缩略图不算数
 
-完整规矩见 `SKILL.md`，50套提示词在 `prompts/`。
+完整规矩见 `SKILL.md`，51套提示词在 `prompts/`。
 
 - 90年代秀场反转片：`prompts/nineties-runway-three-prompt-en-20261228.md`，示例 `examples/nineties-runway.jpg`
 
@@ -57,3 +57,4 @@
 - 冬日楼梯间灰蓝围巾四图：`prompts/winter-stairwell-scarf-four-prompt-en-20261230.md`，示例 `examples/winter-stairwell-scarf.jpg`
 - 海边日出胶片五图（暗屋门框/眼睛特写/宽画幅回头/木船后/正面分界光）：`prompts/seaside-sunrise-film-five-prompt-en-20261230.md`，例图 `examples/seaside-sunrise-film.jpg`
 - 枯绣球秋日四图（趴草地/倒脸仰躺/花丛推枝/俯拍躺草叶）：`prompts/dried-hydrangea-autumn-four-prompt-en-20261231.md`，例图 `examples/dried-hydrangea-autumn.jpg`
+- 金合欢奶油黄光晕四图（仰躺草地/靠手臂挡眼/正脸抬眼/逆光侧脸）：`prompts/mimosa-cream-halo-four-prompt-en-20261231.md`，例图 `examples/mimosa-cream-halo.jpg`
