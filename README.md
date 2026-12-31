@@ -1,8 +1,8 @@
 # AI写真 Skill
 
-| 白高领挂脖 | 蓝宝石 | 黑羽毛珍珠 | 清晨窗光 | 烛光暗调 | 冬日胶片 |
+| 钢桥围巾正脸 | 钢桥围巾回头 | 黑羽毛珍珠 | 清晨窗光 | 烛光暗调 | 冬日胶片 |
 |---|---|---|---|---|---|
-| ![白挂脖](examples/white-halter.jpg) | ![蓝宝石](examples/sapphire.jpg) | ![黑羽毛](examples/black-feather.jpg) | ![清晨窗光](examples/morning-window.jpg) | ![烛光](examples/candlelight.jpg) | ![冬日胶片](examples/winter-film.jpg) |
+| ![钢桥围巾正脸](examples/white-halter.jpg) | ![钢桥围巾回头](examples/sapphire.jpg) | ![黑羽毛](examples/black-feather.jpg) | ![清晨窗光](examples/morning-window.jpg) | ![烛光](examples/candlelight.jpg) | ![冬日胶片](examples/winter-film.jpg) |
 
 ## 写真是什么
 一个人、一套光、一个机位，拍出一组照片。穿搭和场景不重要，重要的是怎么拍、光怎么打、皮肤和头发什么质感。
