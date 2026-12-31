@@ -32,7 +32,7 @@
 3. **动作骨架**：拆到手放哪、头往哪偏，不写形容词
 4. **放大检查**：手、耳环、发型、镜子倒影，缩略图不算数
 
-完整规矩见 `SKILL.md`，54套提示词在 `prompts/`。
+完整规矩见 `SKILL.md`，55套提示词在 `prompts/`。
 
 - 90年代秀场反转片：`prompts/nineties-runway-three-prompt-en-20261228.md`，示例 `examples/nineties-runway.jpg`
 
@@ -61,3 +61,4 @@
 - 绿荫碎花裙四图（叶影闭眼/大叶子遮眼/蹲着捏野花/枫叶高机位）：`prompts/green-shade-floral-four-prompt-en-20261231.md`，例图 `examples/green-shade-floral.jpg`
 - 雪地条纹高领五图（逆光回头/趴雪堆侧脸/趴雪堆正脸/太阳星芒侧脸/低头碎雪特写）：`prompts/snow-striped-turtleneck-five-prompt-en-20261231.md`，例图 `examples/snow-striped-turtleneck.jpg`
 - 雾灰紫棚拍蓝灰针织五图（完全正面/趴桌交叠小臂/双手握发/趴桌枕小臂/坐桌边扶脸）：`prompts/misty-lilac-blue-knit-five-prompt-en-20261231.md`，例图 `examples/misty-lilac-blue-knit.jpg`
+- 墨绿钢桥金光黑围巾五图（埋围巾正脸/肩上回头/靠柱闭眼/近景侧脸/转头按围巾）`prompts/steel-bridge-golden-scarf-five-prompt-en-20261231.md`，示例 `examples/steel-bridge-golden-scarf.jpg`
