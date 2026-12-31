@@ -1,11 +1,11 @@
 ---
 name: ai-portrait-photo
-description: 生成同一个人53套AI写真提示词，含锁脸方法、借维度规矩和翻车检查清单。用户要写真提示词、复刻写真光感、换姿势，或想让AI角色保持同一张脸时使用。
+description: 生成同一个人54套AI写真提示词，含锁脸方法、借维度规矩和翻车检查清单。用户要写真提示词、复刻写真光感、换姿势，或想让AI角色保持同一张脸时使用。
 ---
 
 # AI写真 Skill
 
-只要写真：一个人、一套光、一个机位拍一组。重要的是拍摄、光感、皮肤和头发质感。prompts/里53套，每套一条现成提示词，姿势逐张锁定，示例图在examples/。
+只要写真：一个人、一套光、一个机位拍一组。重要的是拍摄、光感、皮肤和头发质感。prompts/里54套，每套一条现成提示词，姿势逐张锁定，示例图在examples/。
 
 ## 用法
 
@@ -43,3 +43,4 @@ description: 生成同一个人53套AI写真提示词，含锁脸方法、借维
 - 金合欢奶油黄光晕四图（仰躺草地/靠手臂挡眼/正脸抬眼/逆光侧脸）：`prompts/mimosa-cream-halo-four-prompt-en-20261231.md`，例图 `examples/mimosa-cream-halo.jpg`
 - 绿荫碎花裙四图（叶影闭眼/大叶子遮眼/蹲着捏野花/枫叶高机位）：`prompts/green-shade-floral-four-prompt-en-20261231.md`，例图 `examples/green-shade-floral.jpg`
 - 雪地条纹高领五图（逆光回头/趴雪堆侧脸/趴雪堆正脸/太阳星芒侧脸/低头碎雪特写）：`prompts/snow-striped-turtleneck-five-prompt-en-20261231.md`，例图 `examples/snow-striped-turtleneck.jpg`
+- 雾灰紫棚拍蓝灰针织五图（完全正面/趴桌交叠小臂/双手握发/趴桌枕小臂/坐桌边扶脸）：`prompts/misty-lilac-blue-knit-five-prompt-en-20261231.md`，例图 `examples/misty-lilac-blue-knit.jpg`
