@@ -1,11 +1,11 @@
 ---
 name: ai-portrait-photo
-description: 生成同一个人50套AI写真提示词，含锁脸方法、借维度规矩和翻车检查清单。用户要写真提示词、复刻写真光感、换姿势，或想让AI角色保持同一张脸时使用。
+description: 生成同一个人51套AI写真提示词，含锁脸方法、借维度规矩和翻车检查清单。用户要写真提示词、复刻写真光感、换姿势，或想让AI角色保持同一张脸时使用。
 ---
 
 # AI写真 Skill
 
-只要写真：一个人、一套光、一个机位拍一组。重要的是拍摄、光感、皮肤和头发质感。prompts/里50套，每套一条现成提示词，姿势逐张锁定，示例图在examples/。
+只要写真：一个人、一套光、一个机位拍一组。重要的是拍摄、光感、皮肤和头发质感。prompts/里51套，每套一条现成提示词，姿势逐张锁定，示例图在examples/。
 
 ## 用法
 
@@ -40,3 +40,4 @@ description: 生成同一个人50套AI写真提示词，含锁脸方法、借维
 - 冬日楼梯间灰蓝围巾四图：`prompts/winter-stairwell-scarf-four-prompt-en-20261230.md`，示例 `examples/winter-stairwell-scarf.jpg`
 - 海边日出胶片五图（暗屋门框/眼睛特写/宽画幅回头/木船后/正面分界光）：`prompts/seaside-sunrise-film-five-prompt-en-20261230.md`，例图 `examples/seaside-sunrise-film.jpg`
 - 枯绣球秋日四图（趴草地/倒脸仰躺/花丛推枝/俯拍躺草叶）：`prompts/dried-hydrangea-autumn-four-prompt-en-20261231.md`，例图 `examples/dried-hydrangea-autumn.jpg`
+- 金合欢奶油黄光晕四图（仰躺草地/靠手臂挡眼/正脸抬眼/逆光侧脸）：`prompts/mimosa-cream-halo-four-prompt-en-20261231.md`，例图 `examples/mimosa-cream-halo.jpg`
