@@ -32,7 +32,7 @@
 3. **动作骨架**：拆到手放哪、头往哪偏，不写形容词
 4. **放大检查**：手、耳环、发型、镜子倒影，缩略图不算数
 
-完整规矩见 `SKILL.md`，60套提示词在 `prompts/`。
+完整规矩见 `SKILL.md`，61套提示词在 `prompts/`。
 
 - 90年代秀场反转片：`prompts/nineties-runway-three-prompt-en-20261228.md`，示例 `examples/nineties-runway.jpg`
 
@@ -67,3 +67,4 @@
 - 海鸥码头逆光四图（近侧脸头发盖脸/转头看海鸥/正脸影子头发前扑/下巴衣领扣子特写）：`prompts/seagull-pier-backlight-four-prompt-en-20270101.md`，示例 `examples/seagull-pier-backlight.jpg`
 - 深秋红叶奶白高领五图（红叶眼睛特写/木屋窗口迎光/躺落叶俯拍/蹲落叶逆光/手挡光手影）：`prompts/autumn-red-leaf-cream-turtleneck-five-prompt-en-20270101.md`，示例 `examples/autumn-red-leaf-cream-turtleneck.jpg`
 - 夜街慢快门闪光光线三图（回头光线甩/靠电线杆车灯带/转圈弧形光）：`prompts/night-flash-light-trails-three-prompt-en-20270101.md`，示例 `examples/night-flash-light-trails.jpg`
+- 车窗夕阳小雏菊五图（车内窄光/后视镜眼睛/闭眼吹风侧脸/躺后座窗形光/车窗托下巴）：`prompts/car-window-sunset-daisy-five-prompt-en-20270101.md`，示例 `examples/car-window-sunset-daisy.jpg`
