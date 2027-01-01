@@ -32,7 +32,7 @@
 3. **动作骨架**：拆到手放哪、头往哪偏，不写形容词
 4. **放大检查**：手、耳环、发型、镜子倒影，缩略图不算数
 
-完整规矩见 `SKILL.md`，57套提示词在 `prompts/`。
+完整规矩见 `SKILL.md`，58套提示词在 `prompts/`。
 
 - 90年代秀场反转片：`prompts/nineties-runway-three-prompt-en-20261228.md`，示例 `examples/nineties-runway.jpg`
 
@@ -64,3 +64,4 @@
 - 墨绿钢桥金光黑围巾五图（埋围巾正脸/肩上回头/靠柱闭眼/近景侧脸/转头按围巾）`prompts/steel-bridge-golden-scarf-five-prompt-en-20261231.md`，示例 `examples/steel-bridge-golden-scarf.jpg`
 - 沙丘墨蓝披巾金光六图（抱膝侧脸/正脸头发横飞/转头按披巾/肩上回头/披巾透光扬起/影子爬鼻尖特写）：`prompts/dune-blue-scarf-golden-six-prompt-en-20261231.md`，示例 `examples/dune-blue-scarf-golden.jpg`
 - 樱花湖花影四图（闭眼侧脸靠树/趴石指尖碰水/水面倒影/躺草本子扣脸）：`prompts/cherry-lake-flower-shadow-four-prompt-en-20270101.md`，示例 `examples/cherry-lake-flower-shadow.jpg`
+- 海鸥码头逆光四图（近侧脸头发盖脸/转头看海鸥/正脸影子头发前扑/下巴衣领扣子特写）：`prompts/seagull-pier-backlight-four-prompt-en-20270101.md`，示例 `examples/seagull-pier-backlight.jpg`
