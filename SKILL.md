@@ -1,11 +1,11 @@
 ---
 name: ai-portrait-photo
-description: 生成同一个人62套AI写真提示词，含锁脸方法、借维度规矩和翻车检查清单。用户要写真提示词、复刻写真光感、换姿势，或想让AI角色保持同一张脸时使用。
+description: 生成同一个人63套AI写真提示词，含锁脸方法、借维度规矩和翻车检查清单。用户要写真提示词、复刻写真光感、换姿势，或想让AI角色保持同一张脸时使用。
 ---
 
 # AI写真 Skill
 
-只要写真：一个人、一套光、一个机位拍一组。重要的是拍摄、光感、皮肤和头发质感。prompts/里62套，每套一条现成提示词，姿势逐张锁定，示例图在examples/。
+只要写真：一个人、一套光、一个机位拍一组。重要的是拍摄、光感、皮肤和头发质感。prompts/里63套，每套一条现成提示词，姿势逐张锁定，示例图在examples/。
 
 ## 用法
 
@@ -51,3 +51,4 @@ description: 生成同一个人62套AI写真提示词，含锁脸方法、借维
 - 深秋红叶奶白高领五图（红叶眼睛特写/木屋窗口迎光/躺落叶俯拍/蹲落叶逆光/手挡光手影）：`prompts/autumn-red-leaf-cream-turtleneck-five-prompt-en-20270101.md`，示例 `examples/autumn-red-leaf-cream-turtleneck.jpg`
 - 夜街慢快门闪光光线三图（回头光线甩/靠电线杆车灯带/转圈弧形光）：`prompts/night-flash-light-trails-three-prompt-en-20270101.md`，示例 `examples/night-flash-light-trails.jpg`
 - 车窗夕阳小雏菊五图（车内窄光/后视镜眼睛/闭眼吹风侧脸/躺后座窗形光/车窗托下巴）：`prompts/car-window-sunset-daisy-five-prompt-en-20270101.md`，示例 `examples/car-window-sunset-daisy.jpg`
+- 蓝调城市闪光四图（正面头发横脸/护栏回头/仰拍全天空/慢快门车灯拖影）：`prompts/blue-hour-city-flash-four-prompt-en-20270102.md`，示例 `examples/blue-hour-city-flash.jpg`
