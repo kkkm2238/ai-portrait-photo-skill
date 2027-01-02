@@ -1,11 +1,11 @@
 ---
 name: ai-portrait-photo
-description: 生成同一个人67套AI写真提示词，含锁脸方法、借维度规矩和翻车检查清单。用户要写真提示词、复刻写真光感、换姿势，或想让AI角色保持同一张脸时使用。
+description: 生成同一个人68套AI写真提示词，含锁脸方法、借维度规矩和翻车检查清单。用户要写真提示词、复刻写真光感、换姿势，或想让AI角色保持同一张脸时使用。
 ---
 
 # AI写真 Skill
 
-只要写真：一个人、一套光、一个机位拍一组。重要的是拍摄、光感、皮肤和头发质感。prompts/里67套，每套一条现成提示词，姿势逐张锁定，示例图在examples/。
+只要写真：一个人、一套光、一个机位拍一组。重要的是拍摄、光感、皮肤和头发质感。prompts/里68套，每套一条现成提示词，姿势逐张锁定，示例图在examples/。
 
 ## 用法
 
@@ -56,3 +56,4 @@ description: 生成同一个人67套AI写真提示词，含锁脸方法、借维
 - 冬日车内围巾雪地四图（靠车门睡着/拉围巾看雪/围巾到鼻尖/窗边回头）：`prompts/winter-car-scarf-snow-four-prompt-en-20270102.md`，示例 `examples/winter-car-scarf-snow.jpg`
 - 伦勃朗木屋护耳帽四图（聚光灯毛袖口/站姿插兜/反坐木椅/地毯仰脸挡光）：`prompts/rembrandt-cabin-earflap-four-prompt-en-20270102.md`，示例 `examples/rembrandt-cabin-earflap.jpg`
 - 蓝天奶白针织四图（草坡躺侧脸/转圈裙摆/歪头摸发/弯腰看镜头）：`prompts/blue-sky-cream-knit-four-prompt-en-20270102.md`，示例 `examples/blue-sky-cream-knit.jpg`
+- Y2K大背头杂志封面三图（全身墨镜/近景扶发/侧身回头）：`prompts/y2k-slickback-cover-three-prompt-en-20270102.md`，示例 `examples/y2k-slickback-cover.jpg`
