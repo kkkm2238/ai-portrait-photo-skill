@@ -32,7 +32,7 @@
 3. **动作骨架**：拆到手放哪、头往哪偏，不写形容词
 4. **放大检查**：手、耳环、发型、镜子倒影，缩略图不算数
 
-完整规矩见 `SKILL.md`，66套提示词在 `prompts/`。
+完整规矩见 `SKILL.md`，67套提示词在 `prompts/`。
 
 - 90年代秀场反转片：`prompts/nineties-runway-three-prompt-en-20261228.md`，示例 `examples/nineties-runway.jpg`
 
@@ -72,3 +72,4 @@
 - 玉兰正午旗袍四图（花枝回头/侧脸举玉兰/微距单眼/玉兰叶影）：`prompts/magnolia-noon-qipao-four-prompt-en-20270102.md`，示例 `examples/magnolia-noon-qipao.jpg`
 - 冬日车内围巾雪地四图（靠车门睡着/拉围巾看雪/围巾到鼻尖/窗边回头）：`prompts/winter-car-scarf-snow-four-prompt-en-20270102.md`，示例 `examples/winter-car-scarf-snow.jpg`
 - 伦勃朗木屋护耳帽四图（聚光灯毛袖口/站姿插兜/反坐木椅/地毯仰脸挡光）：`prompts/rembrandt-cabin-earflap-four-prompt-en-20270102.md`，示例 `examples/rembrandt-cabin-earflap.jpg`
+- 蓝天奶白针织四图（草坡躺侧脸/转圈裙摆/歪头摸发/弯腰看镜头）：`prompts/blue-sky-cream-knit-four-prompt-en-20270102.md`，示例 `examples/blue-sky-cream-knit.jpg`
