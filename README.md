@@ -32,7 +32,7 @@
 3. **动作骨架**：拆到手放哪、头往哪偏，不写形容词
 4. **放大检查**：手、耳环、发型、镜子倒影，缩略图不算数
 
-完整规矩见 `SKILL.md`，64套提示词在 `prompts/`。
+完整规矩见 `SKILL.md`，65套提示词在 `prompts/`。
 
 - 90年代秀场反转片：`prompts/nineties-runway-three-prompt-en-20261228.md`，示例 `examples/nineties-runway.jpg`
 
@@ -70,3 +70,4 @@
 - 车窗夕阳小雏菊五图（车内窄光/后视镜眼睛/闭眼吹风侧脸/躺后座窗形光/车窗托下巴）：`prompts/car-window-sunset-daisy-five-prompt-en-20270101.md`，示例 `examples/car-window-sunset-daisy.jpg`
 - 蓝调城市闪光四图（正面头发横脸/护栏回头/仰拍全天空/慢快门车灯拖影）：`prompts/blue-hour-city-flash-four-prompt-en-20270102.md`，示例 `examples/blue-hour-city-flash.jpg`
 - 玉兰正午旗袍四图（花枝回头/侧脸举玉兰/微距单眼/玉兰叶影）：`prompts/magnolia-noon-qipao-four-prompt-en-20270102.md`，示例 `examples/magnolia-noon-qipao.jpg`
+- 冬日车内围巾雪地四图（靠车门睡着/拉围巾看雪/围巾到鼻尖/窗边回头）：`prompts/winter-car-scarf-snow-four-prompt-en-20270102.md`，示例 `examples/winter-car-scarf-snow.jpg`
