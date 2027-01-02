@@ -1,11 +1,11 @@
 ---
 name: ai-portrait-photo
-description: 生成同一个人65套AI写真提示词，含锁脸方法、借维度规矩和翻车检查清单。用户要写真提示词、复刻写真光感、换姿势，或想让AI角色保持同一张脸时使用。
+description: 生成同一个人66套AI写真提示词，含锁脸方法、借维度规矩和翻车检查清单。用户要写真提示词、复刻写真光感、换姿势，或想让AI角色保持同一张脸时使用。
 ---
 
 # AI写真 Skill
 
-只要写真：一个人、一套光、一个机位拍一组。重要的是拍摄、光感、皮肤和头发质感。prompts/里65套，每套一条现成提示词，姿势逐张锁定，示例图在examples/。
+只要写真：一个人、一套光、一个机位拍一组。重要的是拍摄、光感、皮肤和头发质感。prompts/里66套，每套一条现成提示词，姿势逐张锁定，示例图在examples/。
 
 ## 用法
 
@@ -54,3 +54,4 @@ description: 生成同一个人65套AI写真提示词，含锁脸方法、借维
 - 蓝调城市闪光四图（正面头发横脸/护栏回头/仰拍全天空/慢快门车灯拖影）：`prompts/blue-hour-city-flash-four-prompt-en-20270102.md`，示例 `examples/blue-hour-city-flash.jpg`
 - 玉兰正午旗袍四图（花枝回头/侧脸举玉兰/微距单眼/玉兰叶影）：`prompts/magnolia-noon-qipao-four-prompt-en-20270102.md`，示例 `examples/magnolia-noon-qipao.jpg`
 - 冬日车内围巾雪地四图（靠车门睡着/拉围巾看雪/围巾到鼻尖/窗边回头）：`prompts/winter-car-scarf-snow-four-prompt-en-20270102.md`，示例 `examples/winter-car-scarf-snow.jpg`
+- 伦勃朗木屋护耳帽四图（聚光灯毛袖口/站姿插兜/反坐木椅/地毯仰脸挡光）：`prompts/rembrandt-cabin-earflap-four-prompt-en-20270102.md`，示例 `examples/rembrandt-cabin-earflap.jpg`
